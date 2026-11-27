@@ -96,3 +96,7 @@ Next version: download the new Setup file and run it. It detects the old install
 
 ## Help
 Bugs or questions: raggen7@live.no
+
+---
+
+#Raggen7 #Android2PC #AndroidToPC #PhoneToPC #FileTransfer #AndroidFileTransfer #WirelessFileTransfer #WiFiTransfer #QRCode #ADB #WirelessDebugging #Windows11 #Filoverføring #MobilTilPC #OverførBilder
