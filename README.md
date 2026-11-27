@@ -99,4 +99,6 @@ Bugs or questions: raggen7@live.no
 
 ---
 
-#Raggen7 #Android2PC #AndroidToPC #PhoneToPC #FileTransfer #AndroidFileTransfer #WirelessFileTransfer #WiFiTransfer #QRCode #ADB #WirelessDebugging #Windows11 #Filoverføring #MobilTilPC #OverførBilder
+Koble Android-telefonen enkelt til PC-en og få full oversikt. / Easily connect your Android phone to your PC and get a full overview.
+
+#Android #AndroidToPC #PhoneToPC #Android2PC #FileTransfer #NoApp #WiFi #ADB #AndroidTilPC #MobilTilPC #Filoverføring #FullOversikt #Raggen7
