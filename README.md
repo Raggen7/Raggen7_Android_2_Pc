@@ -1,37 +1,13 @@
-# Raggen7 Android 2 PC
+# Raggen7 Android 2 Pc
 
-**[⬇ Last ned siste versjon / Download latest version](https://github.com/Raggen7/Raggen7_Android_2_Pc/releases/latest)** · v1.23.0
+**[⬇ Last ned siste versjon / Download latest version](https://github.com/Raggen7/Raggen7_Android_2_Pc/releases/latest)** · v1.23.2
 
 🇳🇴 Norsk · 🇬🇧 [English below](#english)
 
-Full oversikt over telefonen fra PC-en. Send og hent filer over hjemmenettet, uten app.
-
-Raggen7 Android 2 PC samler telefonen og PC-en i ett vindu. Til venstre sender du til telefonen, til høyre ser du det du mottar. Du trenger ingen app, konto eller sky: skann QR-koden med kameraet, og du er i gang på under et minutt.
-
-Enkelt å bruke: dra filer inn i vinduet, lim inn tekst med Ctrl+V, og se fremdrift, fart og tid igjen mens det overføres. Innebygd hjelp (F1) forklarer hvert valg, med bilder for oppsettet på telefonen.
-
-Full oversikt over telefonen: bla i mappene side om side med PC-en, se bilder og videoer som miniatyrer, spill av video, og finn alle bilder, filmer eller dokumenter med de nyeste først. Kopier, flytt, gi nytt navn og slett rett fra PC-en.
-
-Tilkoblet på samme nett: setter du opp trådløs feilsøking på telefonen én gang, finner programmet telefonen selv når den er på samme Wi-Fi som PC-en, uten ny QR-kode. Da kan nye skjermbilder, bilder og opptak også hentes til PC-en automatisk. Trådløs feilsøking må være slått på; Android kan slå den av ved omstart eller nettverksbytte.
-
-Video som viser programmet kommer senere.
-## Dette kan programmet
-- Koble til med QR-kode: ingen app på telefonen
-- Send filer, mapper, bilder, tekst og lenker begge veier
-- Dra og slipp, Ctrl+V og «Last ned alle som ZIP»
-- Last ned videolenker fra telefonen til PC-en
-- Bla i hele telefonen fra PC-en, side om side (trådløst, USB-kabel eller FTP)
-- Miniatyrer, bildeviser og videoavspilling
-- Alle bilder, filmer og dokumenter samlet, nyeste først
-- Telefonen finnes automatisk på samme Wi-Fi etter første oppsett
-- Hent nye skjermbilder, bilder og opptak automatisk
-- Rydd store bildemapper i omganger, med bekreftelse før sletting
-- Kan ligge i systemfeltet og motta i bakgrunnen
-- Norsk og engelsk, tre temaer (blått, mørkt, lyst)
-
+Skriv her hva programmet gjør, med vanlige ord.
 ## Les dette før du laster ned
-- **Krav:** Windows 10 eller 11 (64-bit). Android-telefon og PC på samme Wi-Fi-nettverk. For å bla i telefonen og for automatisk tilkobling: trådløs feilsøking (Android 11 eller nyere) eller USB-feilsøking.
-- **Lisens:** Sending og mottak med QR-kode er gratis. De første 30 dagene er alt åpent. Deretter låses ekstrafunksjonene (bla i telefonen, tilkobling uten QR og automatisk utklippstavle) til du har en kode. Koden får du ved å donere 100 kr eller mer med Vipps (Norge) eller PayPal (alle land). Koden gjelder ett program på én PC.
+- **Krav:** Windows 10 eller 11 (64-bit).
+- **Lisens:** Fri bruk. Av og til vises en støtte-påminnelse. Doner 50 kr eller mer i Vipps for å fjerne den, og få rett til å melde feil og få oppdateringer.
 - **Windows-advarsel:** Programmet er ikke kodesignert, så Windows kan vise «Windows beskyttet PC-en din». Trykk **Mer info** og så **Kjør likevel**. Det skjer med alle nye programmer uten betalt signatur.
 - **Personvern:** Programmet sender ikke data til meg. Innstillinger og logg ligger på din egen PC.
 
@@ -54,34 +30,10 @@ Feil eller spørsmål: raggen7@live.no
 <a name="english"></a>
 ## 🇬🇧 English
 
-Full overview of your phone from the PC. Send and fetch files over your home network, no app needed.
-
-Raggen7 Android 2 PC brings your phone and your PC together in one window. Send to the phone on the left, see what you receive on the right. No app, account or cloud: scan the QR code with the camera and you are up and running in under a minute.
-
-Easy to use: drag files into the window, paste text with Ctrl+V, and watch progress, speed and time left during transfers. Built-in help (F1) explains every option, with pictures for the setup on the phone.
-
-Full overview of the phone: browse its folders side by side with the PC, see photos and videos as thumbnails, play videos, and find all pictures, videos or documents with the newest first. Copy, move, rename and delete straight from the PC.
-
-Connected on the same network: set up wireless debugging on the phone once, and the program finds the phone by itself when it is on the same Wi-Fi as the PC, with no new QR code. New screenshots, photos and recordings can then also be fetched to the PC automatically. Wireless debugging must be turned on; Android may turn it off after a restart or a network change.
-
-A video showing the program is coming later.
-## What it does
-- Connect with a QR code: no app on the phone
-- Send files, folders, photos, text and links both ways
-- Drag and drop, Ctrl+V and «Download all as ZIP»
-- Download video links from the phone to the PC
-- Browse the whole phone from the PC, side by side (wireless, USB cable or FTP)
-- Thumbnails, picture viewer and video playback
-- All pictures, videos and documents in one list, newest first
-- The phone is found automatically on the same Wi-Fi after the first setup
-- Fetch new screenshots, photos and recordings automatically
-- Tidy large photo folders in batches, with confirmation before deleting
-- Can stay in the system tray and receive in the background
-- Norwegian and English, three themes (blue, dark, light)
-
+Write here what the program does, in plain words.
 ## Read this before you download
-- **Requirements:** Windows 10 or 11 (64-bit). Android phone and PC on the same Wi-Fi network. For browsing the phone and automatic connection: wireless debugging (Android 11 or newer) or USB debugging.
-- **License:** Sending and receiving with the QR code is free. Everything is open for the first 30 days. After that the extra features (browsing the phone, connecting without QR and the automatic clipboard) are locked until you have a code. You get the code by donating 100 NOK or more via PayPal (any country) or Vipps (Norway only). One code covers one program on one PC.
+- **Requirements:** Windows 10 or 11 (64-bit).
+- **License:** Free to use. A support reminder is shown now and then. Donate 50 NOK or more via Vipps to remove it and get the right to report bugs and receive updates.
 - **Windows warning:** The program is not code-signed, so Windows may show «Windows protected your PC». Click **More info** and then **Run anyway**. This happens with all new unsigned programs.
 - **Privacy:** The program does not send any data to me. Settings and logs stay on your own PC.
 
