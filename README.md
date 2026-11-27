@@ -2,7 +2,7 @@
 
 **[⬇ Last ned siste versjon / Download latest version](https://github.com/Raggen7/Raggen7_Android_2_Pc/releases/latest)** · v1.23.2
 
-[![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-00c8ff?style=for-the-badge)](https://raggen7.github.io/Android_2_PC.mp4)
+[![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/Android_2_PC.mp4)
 
 🇳🇴 Norsk · 🇬🇧 [English below](#english)
 
