@@ -2,6 +2,8 @@
 
 **[⬇ Last ned siste versjon / Download latest version](https://github.com/Raggen7/Raggen7_Android_2_Pc/releases/latest)** · v1.23.2
 
+[![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-00c8ff?style=for-the-badge)](https://raggen7.github.io/Android_2_PC.mp4)
+
 🇳🇴 Norsk · 🇬🇧 [English below](#english)
 
 Full oversikt over telefonen fra PC-en. Send og hent filer over hjemmenettet, uten app.
@@ -13,8 +15,6 @@ Enkelt å bruke: dra filer inn i vinduet, lim inn tekst med Ctrl+V, og se fremdr
 Full oversikt over telefonen: bla i mappene side om side med PC-en, se bilder og videoer som miniatyrer, spill av video, og finn alle bilder, filmer eller dokumenter med de nyeste først. Kopier, flytt, gi nytt navn og slett rett fra PC-en.
 
 Tilkoblet på samme nett: setter du opp trådløs feilsøking på telefonen én gang, finner programmet telefonen selv når den er på samme Wi-Fi som PC-en, uten ny QR-kode. Da kan nye skjermbilder, bilder og opptak også hentes til PC-en automatisk. Trådløs feilsøking må være slått på; Android kan slå den av ved omstart eller nettverksbytte.
-
-Video som viser programmet kommer senere.
 ## Dette kan programmet
 - Koble til med QR-kode: ingen app på telefonen
 - Send filer, mapper, bilder, tekst og lenker begge veier
@@ -63,8 +63,6 @@ Easy to use: drag files into the window, paste text with Ctrl+V, and watch progr
 Full overview of the phone: browse its folders side by side with the PC, see photos and videos as thumbnails, play videos, and find all pictures, videos or documents with the newest first. Copy, move, rename and delete straight from the PC.
 
 Connected on the same network: set up wireless debugging on the phone once, and the program finds the phone by itself when it is on the same Wi-Fi as the PC, with no new QR code. New screenshots, photos and recordings can then also be fetched to the PC automatically. Wireless debugging must be turned on; Android may turn it off after a restart or a network change.
-
-A video showing the program is coming later.
 ## What it does
 - Connect with a QR code: no app on the phone
 - Send files, folders, photos, text and links both ways
