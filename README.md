@@ -1,20 +1,21 @@
 # Raggen7 Android 2 PC
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Android_2_Pc/releases/latest)** · v1.23.2
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Android_2_Pc/releases/latest)** · v1.25.0
 
-[![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/android2pc.mp4)
+[![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/Android_2_PC.mp4)
 
-![Raggen7 Android 2 PC, screenshot 1](bilder/skjermbilde_1.webp)
+![Raggen7 Android 2 PC, screenshot 1](bilder/rutenett.webp)
 
 🇳🇴 Norsk · 🇬🇧 [English below](#english)
 
 Få bildene fra mobilen til PC-en på under et minutt. Uten app, kabel eller sky.
 
-Skann en QR-kode, og send filer begge veier over ditt eget Wi-Fi. Vil du ha mer, kan du bla i hele telefonen fra PC-en og rydde i bildene på stor skjerm.
+Skann en QR-kode, og send filer begge veier over ditt eget Wi-Fi. Med fast kode holder det å skanne én gang. Vil du ha mer, kan du bla i hele telefonen fra PC-en og rydde i bildene på stor skjerm.
 ## Dette kan programmet
 - Ingenting å installere på telefonen: skann og start
 - Bilder, videoer, filer, tekst og lenker begge veier
 - Bla i telefonen side om side med PC-en
+- Par telefonen med QR-kode, uten å taste inn adresser
 - Nye bilder og skjermbilder kan hentes automatisk
 - Alt går over hjemmenettet, uten konto og sky
 
@@ -40,11 +41,12 @@ Feil eller spørsmål: raggen7@live.no
 
 Get your phone photos onto the PC in under a minute. No app, cable or cloud.
 
-Scan a QR code and send files both ways over your own Wi-Fi. Want more? Browse the whole phone from the PC and tidy your photos on a big screen.
+Scan a QR code and send files both ways over your own Wi-Fi. With a fixed code you only scan once. Want more? Browse the whole phone from the PC and tidy your photos on a big screen.
 ## What it does
 - Nothing to install on the phone: scan and go
 - Photos, videos, files, text and links both ways
 - Browse the phone side by side with the PC
+- Pair the phone with a QR code, no addresses to type
 - New photos and screenshots can be fetched automatically
 - Everything stays on your home network, no account and no cloud
 
