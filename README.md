@@ -1,8 +1,8 @@
 # Raggen7 Android 2 PC
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Android_2_Pc/releases/latest)** · v1.25.1
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Android_2_Pc/releases/latest)** · v1.25.2
 
-[![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/Android_2_PC.mp4)
+[![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/android2pc.mp4)
 
 [![📖 Manual](https://img.shields.io/badge/%F0%9F%93%96_Manual-00c8ff?style=for-the-badge)](https://raggen7.github.io/android2pc_manual.html)
 
